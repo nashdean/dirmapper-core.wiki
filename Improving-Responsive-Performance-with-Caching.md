@@ -1,3 +1,6 @@
+The following wiki was written for `v0.2.4`
+***
+
 # Introduction
 The caching logic in the dirmapper-core library is designed to optimize the summarization process by storing and retrieving summaries of directory structures and files. This helps avoid redundant API calls, improving performance and reducing costs. The caching logic is implemented using the SummaryCache class and the cached_api_call decorator.
 
