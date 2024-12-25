@@ -2,7 +2,7 @@
 > This wiki was written for `v0.2.4`
 
 ## Introduction
-In the dirmapper-core library, parallelization is used to speed up the processing of large files and multiple file summaries. This is achieved using Python's [concurrent.futures.ThreadPoolExecutor](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%202.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) to run tasks concurrently. Here’s a detailed explanation of how parallelization is implemented for chunking and file summaries:
+In the **dirmapper-core** library, parallelization is used to speed up the processing of large files and multiple file summaries. This is achieved using Python's [concurrent.futures.ThreadPoolExecutor](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%202.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) to run tasks concurrently. Here’s a detailed explanation of how parallelization is implemented for chunking and file summaries:
 
 ## Parallelization in File Summarization
 1. **Summarizing Multiple Files in Parallel**
