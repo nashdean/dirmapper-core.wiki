@@ -1,10 +1,10 @@
-The following wiki was written for `v0.2.4`
-***
+# Improving Performance with API Caching
+> The following wiki was written for the release of `v0.2.4`
 
-# Introduction
+## Introduction
 The caching logic in the dirmapper-core library is designed to optimize the summarization process by storing and retrieving summaries of directory structures and files. This helps avoid redundant API calls, improving performance and reducing costs. The caching logic is implemented using the SummaryCache class and the cached_api_call decorator.
 
-# SummaryCache Class
+## SummaryCache Class
 The SummaryCache class is responsible for managing the cache. It uses the diskcache library to store cache entries on disk. Here are the key components and methods of the SummaryCache class:
 1. **Initialization**
 ```python
