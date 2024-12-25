@@ -184,4 +184,5 @@ def _summarize_chunk(self, chunk_key: str, file_name: str, chunk: str,
 1. **Processing a Batch of Files**: The `_process_batch` method processes a batch of files using a thread pool, where each file is summarized in a separate thread.
 1. **Summarizing Large Content by Splitting into Chunks**: The `_summarize_large_content` method splits large content into smaller chunks and processes each chunk in parallel using a thread pool. This ensures that large files are summarized efficiently.
 1. **Summarizing a Single Chunk**: The `_summarize_chunk` method processes a single chunk of content and uses caching to avoid redundant API calls.
+
 By using parallelization, the **dirmapper-core** library efficiently handles large files and multiple file summaries, significantly improving performance and reducing the time required for summarization tasks.
