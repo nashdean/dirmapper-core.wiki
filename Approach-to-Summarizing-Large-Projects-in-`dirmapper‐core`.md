@@ -1,5 +1,5 @@
-> The following wiki was written for planning v0.2.3
 # Directory Summarization Issue in `dirmapper-core`
+> The following wiki was written for planning v0.2.3
 
 **Summary**:  
 This page documents an issue encountered when summarizing large directory structures, such as `dirmapper-core`, using the Directory Summarizer. A JSON Parse error was identified during API requests due to exceeding token limits for large inputs. This issue poses challenges for building a scalable summarization feature, especially for complex directory structures.
