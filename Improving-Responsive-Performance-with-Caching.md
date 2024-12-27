@@ -66,8 +66,14 @@ def cached_api_call(func):
             return func(self, *args, **kwargs)
 
         try:
-            # Get the DirectoryStructure object from args
+            # Get the DirectoryStructure object and file name from args
             directory_structure = args[0] if args and isinstance(args[0], DirectoryStructure) else None
+            file_name = args[0] if args and isinstance(args[0], str) else "unknown"
+            if directory_structure:
+                if directory_structure.items:
+                    file_name = "DirectoryStructure @"+directory_structure.items[0].path.split('/')[-1]
+                else:
+                    file_name = directory_structure.content_hash
             
             # Generate cache key components
             components = [
